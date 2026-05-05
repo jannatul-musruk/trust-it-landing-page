@@ -1,0 +1,292 @@
+/*Trust-IT (BD) Ltd. — style.css
+   Better typography, spacing, animations*/
+
+/*Google Font Import*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* Brand Tokens */
+:root {
+    --brand-blue: #1e40af;
+    --brand-red: #dc2626;
+    --error-red: #ef4444;
+    --light-bg: #f8fafc;
+    --border-color: #e2e8f0;
+    --text-dark: #0f172a;
+    --text-muted: #64748b;
+}
+
+/* Base */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #eff6ff;
+}
+
+/* Navbar — better hover + underline effect */
+header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+header nav a {
+    position: relative;
+    padding-bottom: 4px;
+    font-size: 0.95rem;
+    letter-spacing: 0.01em;
+}
+
+/* Animated underline on nav links */
+header nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--brand-blue);
+    border-radius: 2px;
+    transition: width 0.25s ease;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-heading {
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-muted);
+}
+
+/* CTA Button — pulse glow effect */
+.cta-btn {
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.03em;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(220, 38, 38, 0.4);
+}
+
+.cta-btn:active {
+    transform: translateY(0);
+}
+
+/* Section Headings */
+.section-title {
+    letter-spacing: -0.01em;
+    color: var(--text-dark);
+}
+
+/* Service Cards — uniform image + hover lift */
+.service-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06),
+        0 1px 2px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+    text-align: center;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(30, 64, 175, 0.1);
+    border-color: rgba(30, 64, 175, 0.25);
+}
+
+/* Uniform image size inside cards */
+.service-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.service-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.6rem;
+    letter-spacing: -0.01em;
+}
+
+.service-card p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* About Section */
+.about-img {
+    border-radius: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-img:hover {
+    transform: scale(1.02);
+}
+
+.about-text h2 {
+    letter-spacing: -0.02em;
+    color: var(--text-dark);
+}
+
+.about-text p {
+    line-height: 1.85;
+    color: var(--text-muted);
+}
+
+/* Contact Form */
+.contact-form-card {
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    font-size: 0.75rem !important;
+    color: var(--text-muted) !important;
+}
+
+input,
+textarea {
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    background: var(--light-bg);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    background: #ffffff;
+}
+
+/* Submit button hover */
+button[type="submit"] {
+    letter-spacing: 0.05em;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.35);
+}
+
+/* Form Validation Styles */
+.error-msg {
+    color: var(--error-red);
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-top: 0.4rem;
+    display: block;
+    min-height: 1rem;
+}
+
+.input-error {
+    border-color: var(--error-red) !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+    background: #fff5f5 !important;
+}
+
+/* Mobile Menu Animation */
+.mobile-menu-hidden {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: max-height 0.3s ease-out, opacity 0.2s ease;
+}
+
+.mobile-menu-active {
+    max-height: 300px;
+    opacity: 1;
+    overflow: hidden;
+    pointer-events: auto;
+    transition: max-height 0.4s ease-in, opacity 0.4s ease;
+}
+
+/* Success Banner */
+#success-message {
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    color: #166534;
+    padding: 1rem 1.25rem;
+    border-radius: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+#success-message.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+footer h4 {
+    letter-spacing: -0.01em;
+}
+
+footer a {
+    transition: color 0.2s ease;
+}
+
+/* Scroll Reveal Animation
+   (elements fade up when page loads) */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up {
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.fade-up-delay-1 {
+    animation-delay: 0.1s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.fade-up-delay-2 {
+    animation-delay: 0.2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.fade-up-delay-3 {
+    animation-delay: 0.3s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}

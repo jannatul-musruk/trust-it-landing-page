@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trust-IT (BD) Ltd. — Leading software and IT-enabled service provider in Bangladesh.">
+    <title>Trust-IT (BD) Ltd. | Value. Innovation. Technology.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50" style="background: #0f172a;">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center" role="navigation"
+            aria-label="Main Navigation">
+
+            <a href="#" class="flex items-center gap-3">
+                <img src="image/logo.png" alt="Trust-IT (BD) Ltd. Logo" class="h-11 w-auto">
+                <div>
+                    <div class="text-white font-bold text-lg leading-tight">Trust-IT (BD) Ltd.</div>
+                    <div class="text-slate-400 text-xs">Value. Innovation. Technology.</div>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 font-semibold">
+                <a href="#" class="text-slate-300 hover:text-white transition-colors text-sm">Home</a>
+                <a href="#services" class="text-slate-300 hover:text-white transition-colors text-sm">Services</a>
+                <a href="#about" class="text-slate-300 hover:text-white transition-colors text-sm">About</a>
+                <a href="#contact"
+                    class="bg-[#dc2626] text-white px-5 py-2 rounded-lg hover:bg-red-700 transition-colors text-sm font-bold">
+                    Contact Us
+                </a>
+            </div>
+
+            <button id="hamburger" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-white"
+                aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu-hidden md:hidden border-t border-slate-700">
+            <div class="px-6 py-4 flex flex-col gap-4 font-medium" style="background: #1e293b;">
+                <a href="#" class="text-slate-300 hover:text-white">Home</a>
+                <a href="#services" class="text-slate-300 hover:text-white">Services</a>
+                <a href="#about" class="text-slate-300 hover:text-white">About</a>
+                <a href="#contact" class="text-slate-300 hover:text-white">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="py-20 lg:py-28" style="background: #0543fd;">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+
+            <div class="md:w-1/2 fade-up">
+                <span class="inline-block bg-blue-50 text-[#1e40af] text-xs font-bold
+                             uppercase tracking-widest px-4 py-1.5 rounded-full mb-6 border border-blue-100">
+                    Bangladesh's #1 IT Partner
+                </span>
+
+                <h1 class="hero-heading text-4xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                    Value. Innovation.
+                    <span
+                        style="background: linear-gradient(135deg, #dc2626, #1e40af); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        Technology.
+                    </span>
+                </h1>
+
+                <p class="hero-description text-lg mb-10 max-w-lg" style="color: #e9ecef;">
+                    The leading software and IT-enabled service provider in Bangladesh,
+                    empowering businesses through cutting-edge digital transformation.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#services"
+                        class="cta-btn bg-[#dc2626] text-white px-8 py-4 rounded-xl font-bold text-base shadow-lg inline-block">
+                        E-Commerce and ERP →
+                    </a>
+                    <a href="#contact"
+                        class="border-2 border-[#1e40af] text-[#1e40af] px-8 py-4 rounded-xl font-bold text-base hover:bg-blue-50 transition-colors inline-block">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 fade-up fade-up-delay-2">
+                <img src="image/hero-bg.png" alt="ERP and E-Commerce Dashboard on multiple devices"
+                    class="w-full h-auto drop-shadow-2xl rounded-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24" style="background: #dbeafe;">
+        <div class="container mx-auto px-6 text-center">
+
+            <p class="text-[#dc2626] font-bold uppercase tracking-widest text-sm mb-3">What We Offer</p>
+            <h2 class="section-title text-3xl md:text-4xl font-extrabold mb-4">Our Core Services</h2>
+            <p class="text-slate-500 mb-4 max-w-xl mx-auto text-sm leading-relaxed">
+                Tailored technology solutions designed to accelerate your business growth.
+            </p>
+            <div class="w-16 h-1 bg-[#dc2626] mx-auto mb-16 rounded-full"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <article class="service-card">
+                    <img src="image/service-erp.png" alt="ERP Solutions">
+                    <h3>ERP Solutions</h3>
+                    <p>Comprehensive modules including Accounting, Sales, POS, HRM, and bespoke Customization.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="image/service-ecommerce.png" alt="E-Commerce Development">
+                    <h3>E-Commerce</h3>
+                    <p>End-to-end online store solutions designed for scalability and high conversion.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="image/service-delivery.png" alt="Delivery Service Integration">
+                    <h3>Delivery Service</h3>
+                    <p>Seamless logistics integration with Pathao, RedX, and SteadFast.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="image/service-payment.png" alt="Payment Gateway">
+                    <h3>Payment Gateway</h3>
+                    <p>Secure transactions through all major mobile and online banking channels.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="image/service-sms.png" alt="SMS Service">
+                    <h3>SMS Service</h3>
+                    <p>Automated business notification solutions and bulk messaging platforms.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24" style="background: #eff6ff;">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+
+            <div class="md:w-1/2 flex justify-center">
+                <img src="image/about-us.png" alt="About Trust-IT BD team" class="about-img max-w-sm w-full">
+            </div>
+
+            <div class="md:w-1/2 about-text">
+                <p class="text-[#dc2626] font-bold uppercase tracking-widest text-sm mb-3">Who We Are</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-6 text-slate-900">
+                    About Trust-IT<br>(BD) Ltd.
+                </h2>
+                <p class="text-slate-500 text-lg italic mb-5 leading-relaxed border-l-4 border-[#1e40af] pl-4">
+                    Trust-IT (BD) Ltd is a software and IT enabled service provider in Bangladesh.
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                    With a lot of core professional expertise, we bridge the gap between business needs and
+                    technological possibilities. Our mission is to deliver innovative value that empowers
+                    the digital economy of Bangladesh.
+                </p>
+
+                <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-100">
+                    <div class="text-center">
+                        <p class="text-3xl font-extrabold text-[#1e40af]">12+</p>
+                        <p class="text-xs text-slate-500 mt-1 font-medium">Years Experience</p>
+                    </div>
+                    <div class="text-center border-x border-slate-100">
+                        <p class="text-3xl font-extrabold text-[#1e40af]">500+</p>
+                        <p class="text-xs text-slate-500 mt-1 font-medium">Happy Clients</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-extrabold text-[#1e40af]">98%</p>
+                        <p class="text-xs text-slate-500 mt-1 font-medium">Satisfaction Rate</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24" style="background: #dbeafe;">
+        <div class="container mx-auto px-6 max-w-2xl">
+
+            <div class="text-center mb-12">
+                <p class="text-[#dc2626] font-bold uppercase tracking-widest text-sm mb-3">Get In Touch</p>
+                <h2 class="section-title text-3xl md:text-4xl font-extrabold mb-4">Let's Build Together</h2>
+                <p class="text-slate-500">Have a project in mind? Send us a message and we'll get back to you within 24
+                    hours.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form-card bg-white p-8 lg:p-12 rounded-2xl">
+
+                <div class="mb-6">
+                    <label for="name" class="block text-sm font-bold text-slate-700 mb-2">Full Name</label>
+                    <input type="text" id="name" placeholder="e.g. jannatul masruk"
+                        class="w-full p-4 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1e40af]">
+                    <span id="name-error" class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-bold text-slate-700 mb-2">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com"
+                        class="w-full p-4 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1e40af]">
+                    <span id="email-error" class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="mb-8">
+                    <label for="message" class="block text-sm font-bold text-slate-700 mb-2">Your Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell us about your project…"
+                        class="w-full p-4 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1e40af]"></textarea>
+                    <span id="message-error" class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-[#1e40af] text-white py-4 rounded-xl font-bold text-base hover:bg-blue-900 transition-all shadow-md">
+                    Send Message →
+                </button>
+
+                <div id="success-message" class="hidden"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0f172a] text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="image/logo.png" alt="Trust-IT Logo" class="h-10 w-auto">
+                        <h4 class="text-xl font-bold">Trust-IT (BD) Ltd.</h4>
+                    </div>
+                    <p class="text-slate-400 mb-2 text-sm">Value. Innovation. Technology.</p>
+                    <p class="text-slate-500 text-sm">
+                        Empowering Bangladesh's digital economy through innovative IT solutions.
+                    </p>
+                </div>
+
+                <div class="space-y-3 md:text-right">
+                    <p>
+                        <span class="text-slate-400 text-sm font-semibold uppercase tracking-widest">Email</span><br>
+                        <a href="mailto:admin@trustitbdltd.com"
+                            class="text-slate-300 hover:text-white text-sm">admin@trustitbdltd.com</a>
+                    </p>
+                    <p>
+                        <span class="text-slate-400 text-sm font-semibold uppercase tracking-widest">Phone</span><br>
+                        <a href="tel:01774631733" class="text-slate-300 hover:text-white text-sm">01774-631733</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 text-center">
+                <p class="text-slate-500 text-sm">
+                    &copy; <span id="footer-year"></span> Trust-IT (BD) Ltd. All rights reserved.
+                    &nbsp;|&nbsp; Dhaka, Bangladesh
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
